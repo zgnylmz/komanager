@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "version": "0.4.4",
+  "released_at": "2026-11-27T00:00:00Z",
+  "asset": {
+    "url": "https://github.com/ORGANIZASYON/KOManager/releases/download/v0.4.4/KOManager-windows-x64-v0.4.4.zip",
+    "sha256": "REPLACE_WITH_64_CHARACTER_SHA256",
+    "size": 12345678
+  },
+  "notes": [
+    "Güvenli otomatik güncelleme altyapısı",
+    "SQLite güncelleme öncesi yedeği"
+  ]
+}

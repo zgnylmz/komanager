@@ -1,0 +1,4 @@
+PySide6>=6.7,<7
+PyQtGraph>=0.13.7,<1
+
+packaging>=23.0
